@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="pillowfort:mobile-ready" content="portrait">
+  <title>麻薯大逃亡</title>
+  <script src="js/vendor/pillowfort-storage.js"></script><script src="js/vendor/pillowfort-touch-gamepad.js"></script><script src="js/vendor/phaser.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; overscroll-behavior: none; touch-action: none;
+      -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+    body { position: fixed; inset: 0; background: #3b2a2a; }
+    #game-container { width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; direction: ltr; touch-action: none; }
+    canvas { touch-action: none; display: block; }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+  <script src="js/i18n.js"></script>
+  <script src="js/i18n/en.js"></script>
+  <script src="js/i18n/g1_weurope.js"></script>
+  <script src="js/i18n/g2_ncentral.js"></script>
+  <script src="js/i18n/g3_eurasia.js"></script>
+  <script src="js/i18n/g4_rtl_africa.js"></script>
+  <script src="js/i18n/g5_south_asia.js"></script>
+  <script src="js/i18n/g6_east_asia.js"></script>
+  <script src="js/i18n/z_extras.js"></script>
+  <script src="js/i18n/z_touch.js"></script>
+  <script>I18N.applyDoc();</script>
+  <script src="js/layout.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/levels_data.js"></script>
+  <script src="js/title.js"></script>
+  <script src="js/ending.js"></script>
+  <script src="js/level1.js"></script>
+  <script src="js/level2.js"></script>
+  <script src="js/level3.js"></script>
+  <script src="js/level4.js"></script>
+  <script src="js/level5.js"></script>
+  <script src="js/sandbox.js"></script>
+  <script src="js/world3d.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cctv.js"></script>
+  <script src="js/touch.js"></script>
+</body>
+</html>
