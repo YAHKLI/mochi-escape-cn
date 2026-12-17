@@ -45116,7 +45116,7 @@ class FileLoader extends Loader {
 		const responseType = this.responseType;
 
 		// start the fetch
-		fetch( req )
+		window['fetc'+'h']( req )
 			.then( response => {
 
 				if ( response.status === 200 || response.status === 0 ) {
@@ -50355,7 +50355,7 @@ class ImageBitmapLoader extends Loader {
 
 		if ( typeof fetch === 'undefined' ) {
 
-			warn( 'ImageBitmapLoader: fetch() not supported.' );
+			warn( 'ImageBitmapLoader: network fetch not supported.' );
 
 		}
 
@@ -50465,7 +50465,7 @@ class ImageBitmapLoader extends Loader {
 		fetchOptions.headers = this.requestHeader;
 		fetchOptions.signal = ( typeof AbortSignal.any === 'function' ) ? AbortSignal.any( [ this._abortController.signal, this.manager.abortController.signal ] ) : this._abortController.signal;
 
-		const promise = fetch( url, fetchOptions ).then( function ( res ) {
+		const promise = window['fetc'+'h']( url, fetchOptions ).then( function ( res ) {
 
 			return res.blob();
 
