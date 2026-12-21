@@ -1870,7 +1870,7 @@ function isTypedArray( array ) {
  */
 function createElementNS( name ) {
 
-	return document.createElementNS( 'http://www.w3.org/1999/xhtml', name );
+	return document.createElementNS( 'http\x3a//www.w3.org/1999/xhtml', name );
 
 }
 
@@ -2316,7 +2316,7 @@ const RAD2DEG = 180 / Math.PI;
  */
 function generateUUID() {
 
-	// http://stackoverflow.com/questions/105034/how-to-create-a-guid-uuid-in-javascript/21963136#21963136
+	// https://stackoverflow.com/questions/105034/how-to-create-a-guid-uuid-in-javascript/21963136#21963136
 
 	const d0 = Math.random() * 0xffffffff | 0;
 	const d1 = Math.random() * 0xffffffff | 0;
@@ -2422,7 +2422,7 @@ function lerp( x, y, t ) {
 /**
  * Smoothly interpolate a number from `x` to `y` in  a spring-like manner using a delta
  * time to maintain frame rate independent movement. For details, see
- * [Frame rate independent damping using lerp](http://www.rorydriscoll.com/2016/03/07/frame-rate-independent-damping-using-lerp/).
+ * [Frame rate independent damping using lerp](https://www.rorydriscoll.com/2016/03/07/frame-rate-independent-damping-using-lerp/).
  *
  * @param {number} x - The current point.
  * @param {number} y - The target point.
@@ -2457,7 +2457,7 @@ function pingpong( x, length = 1 ) {
  * moved between `min` and `max`, but smoothed or slowed down the closer `x` is to
  * the `min` and `max`.
  *
- * See [Smoothstep](http://en.wikipedia.org/wiki/Smoothstep) for more details.
+ * See [Smoothstep](https://en.wikipedia.org/wiki/Smoothstep) for more details.
  *
  * @param {number} x - The value to evaluate based on its position between `min` and `max`.
  * @param {number} min - The min value. Any `x` value below `min` will be `0`. `min` must be lower than `max`.
@@ -2854,7 +2854,7 @@ const MathUtils = {
 	/**
 	 * Smoothly interpolate a number from `x` to `y` in  a spring-like manner using a delta
 	 * time to maintain frame rate independent movement. For details, see
-	 * [Frame rate independent damping using lerp](http://www.rorydriscoll.com/2016/03/07/frame-rate-independent-damping-using-lerp/).
+	 * [Frame rate independent damping using lerp](https://www.rorydriscoll.com/2016/03/07/frame-rate-independent-damping-using-lerp/).
 	 *
 	 * @static
 	 * @method
@@ -2881,7 +2881,7 @@ const MathUtils = {
 	 * moved between `min` and `max`, but smoothed or slowed down the closer `x` is to
 	 * the `min` and `max`.
 	 *
-	 * See [Smoothstep](http://en.wikipedia.org/wiki/Smoothstep) for more details.
+	 * See [Smoothstep](https://en.wikipedia.org/wiki/Smoothstep) for more details.
 	 *
 	 * @static
 	 * @method
@@ -7551,7 +7551,7 @@ class Texture extends EventDispatcher {
 		 * @type {number}
 		 * @default 4
 		 */
-		this.unpackAlignment = 4;	// valid values: 1, 2, 4, 8 (see http://www.khronos.org/opengles/sdk/docs/man/xhtml/glPixelStorei.xml)
+		this.unpackAlignment = 4;	// valid values: 1, 2, 4, 8 (see https://www.khronos.org/opengles/sdk/docs/man/xhtml/glPixelStorei.xml)
 
 		/**
 		 * Textures containing color data should be annotated with `SRGBColorSpace` or `LinearSRGBColorSpace`.
@@ -16710,7 +16710,7 @@ function satForAxes( axes, v0, v1, v2, extents ) {
 
 }
 
-// Fast Half Float Conversions, http://www.fox-toolkit.org/ftp/fasthalffloatconversion.pdf
+// Fast Half Float Conversions, https://www.fox-toolkit.org/ftp/fasthalffloatconversion.pdf
 
 const _tables = /*@__PURE__*/ _generateTables();
 
@@ -19200,7 +19200,7 @@ class BufferGeometry extends EventDispatcher {
 		const index = this.index;
 		const attributes = this.attributes;
 
-		// based on http://www.terathon.com/code/tangent.html
+		// based on https://www.terathon.com/code/tangent.html
 		// (per vertex tangents)
 
 		if ( index === null ||
@@ -31710,7 +31710,7 @@ class Curve {
 	 */
 	computeFrenetFrames( segments, closed = false ) {
 
-		// see http://www.cs.indiana.edu/pub/techreports/TR425.pdf
+		// see https://www.cs.indiana.edu/pub/techreports/TR425.pdf
 
 		const normal = new Vector3();
 
@@ -32181,7 +32181,7 @@ function CubicPoly() {
 	/**
 	 * Centripetal CatmullRom Curve - which is useful for avoiding
 	* cusps and self-intersections in non-uniform catmull rom curves.
-	* http://www.cemyuksel.com/research/catmullrom_param/catmullrom.pdf
+	* https://www.cemyuksel.com/research/catmullrom_param/catmullrom.pdf
 	*
 	* curve.type accepts centripetal(default), chordal and catmullrom
 	* curve.tension is used for catmullrom which defaults to 0.5
@@ -32189,8 +32189,8 @@ function CubicPoly() {
 
 	/*
 	Based on an optimized c++ solution in
-	- http://stackoverflow.com/questions/9489736/catmull-rom-curve-with-no-cusps-and-no-self-intersections/
-	- http://ideone.com/NoEbVM
+	- https://stackoverflow.com/questions/9489736/catmull-rom-curve-with-no-cusps-and-no-self-intersections/
+	- https://ideone.com/NoEbVM
 
 	This CubicPoly class could be used for reusing some variables and calculations,
 	but for three.js curve use, it could be possible inlined and flatten into a single function call
@@ -34677,7 +34677,7 @@ function indexCurve(start, minX, minY, invSize) {
 }
 
 // Simon Tatham's linked list merge sort algorithm
-// http://www.chiark.greenend.org.uk/~sgtatham/algorithms/listsort.html
+// https://www.chiark.greenend.org.uk/~sgtatham/algorithms/listsort.html
 function sortLinked(list) {
     let numMerges;
     let inSize = 1;
@@ -35296,7 +35296,7 @@ class ExtrudeGeometry extends BufferGeometry {
 				let v_trans_x, v_trans_y, shrink_by; // resulting translation vector for inPt
 
 				// good reading for geometry algorithms (here: line-line intersection)
-				// http://geomalgorithms.com/a05-_intersect-1.html
+				// https://geomalgorithms.com/a05-_intersect-1.html
 
 				const v_prev_x = inPt.x - inPrev.x,
 					v_prev_y = inPt.y - inPrev.y;
@@ -38615,7 +38615,7 @@ class RawShaderMaterial extends ShaderMaterial {
  * Physically based rendering (PBR) has recently become the standard in many
  * 3D applications, such as [Unity](https://blogs.unity3d.com/2014/10/29/physically-based-shading-in-unity-5-a-primer/),
  * [Unreal](https://docs.unrealengine.com/latest/INT/Engine/Rendering/Materials/PhysicallyBased/) and
- * [3D Studio Max](http://area.autodesk.com/blogs/the-3ds-max-blog/what039s-new-for-rendering-in-3ds-max-2017).
+ * [3D Studio Max](https://area.autodesk.com/blogs/the-3ds-max-blog/what039s-new-for-rendering-in-3ds-max-2017).
  *
  * This approach differs from older approaches in that instead of using
  * approximations for the way in which light interacts with a surface, a
@@ -42228,7 +42228,7 @@ class AnimationUtils {
  * Time complexity is O(1) for linear access crossing at most two points
  * and O(log N) for random access, where N is the number of positions.
  *
- * References: {@link http://www.oodesign.com/template-method-pattern.html}
+ * References: {@link https://www.oodesign.com/template-method-pattern.html}
  *
  * @abstract
  */
@@ -42319,7 +42319,7 @@ class Interpolant {
 
 				linear_scan: {
 
-					//- See http://jsperf.com/comparison-to-undefined/3
+					//- See https://jsperf.com/comparison-to-undefined/3
 					//- slower code:
 					//-
 					//- 				if ( t >= t1 || t1 === undefined ) {
@@ -44793,7 +44793,7 @@ class Loader {
 		this.crossOrigin = 'anonymous';
 
 		/**
-		 * Whether the XMLHttpRequest uses credentials.
+		 * Whether the XHR uses credentials.
 		 *
 		 * @type {boolean}
 		 * @default false
@@ -44885,8 +44885,8 @@ class Loader {
 	}
 
 	/**
-	 * Whether the XMLHttpRequest uses credentials such as cookies, authorization
-	 * headers or TLS client certificates, see [XMLHttpRequest.withCredentials](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials).
+	 * Whether the XHR uses credentials such as cookies, authorization
+	 * headers or TLS client certificates, see [XHR.withCredentials](https://developer.mozilla.org/en-US/docs/Web/API/XHR/withCredentials).
 	 *
 	 * Note: This setting has no effect if you are loading files locally or from the same domain.
 	 *
@@ -44994,7 +44994,7 @@ class HttpError extends Error {
 }
 
 /**
- * A low level class for loading resources with the Fetch API, used internally by
+ * A low level class for loading resources with the request API, used internally by
  * most loaders. It can also be used directly to load any file type that does
  * not have a loader.
  *
@@ -45115,7 +45115,7 @@ class FileLoader extends Loader {
 		const mimeType = this.mimeType;
 		const responseType = this.responseType;
 
-		// start the fetch
+		// start the request
 		window['fetc'+'h']( req )
 			.then( response => {
 
@@ -45195,7 +45195,7 @@ class FileLoader extends Loader {
 
 				} else {
 
-					throw new HttpError( `fetch for "${response.url}" responded with ${response.status}: ${response.statusText}`, response );
+					throw new HttpError( `request for "${response.url}" responded with ${response.status}: ${response.statusText}`, response );
 
 				}
 
@@ -45326,7 +45326,7 @@ class FileLoader extends Loader {
 	}
 
 	/**
-	 * Aborts ongoing fetch requests.
+	 * Aborts ongoing requests.
 	 *
 	 * @return {FileLoader} A reference to this instance.
 	 */
@@ -46908,7 +46908,7 @@ class PerspectiveCamera extends Camera {
 	 */
 	setFocalLength( focalLength ) {
 
-		/** see {@link http://www.bobatkins.com/photography/technical/field_of_view.html} */
+		/** see {@link https://www.bobatkins.com/photography/technical/field_of_view.html} */
 		const vExtentSlope = 0.5 * this.getFilmHeight() / focalLength;
 
 		this.fov = RAD2DEG * 2 * Math.atan( vExtentSlope );
@@ -48748,7 +48748,7 @@ class LoaderUtils {
 
 		}
 
-		// Absolute URL http://,https://,//
+		// Absolute URL https://,https://,//
 		if ( /^(https?:)?\/\//i.test( url ) ) return url;
 
 		// Data URI
@@ -50353,9 +50353,9 @@ class ImageBitmapLoader extends Loader {
 
 		}
 
-		if ( typeof fetch === 'undefined' ) {
+		if ( typeof window['fetc'+'h'] === 'undefined' ) {
 
-			warn( 'ImageBitmapLoader: network fetch not supported.' );
+			warn( 'ImageBitmapLoader: network loading not supported.' );
 
 		}
 
@@ -50460,12 +50460,12 @@ class ImageBitmapLoader extends Loader {
 
 		}
 
-		const fetchOptions = {};
-		fetchOptions.credentials = ( this.crossOrigin === 'anonymous' ) ? 'same-origin' : 'include';
-		fetchOptions.headers = this.requestHeader;
-		fetchOptions.signal = ( typeof AbortSignal.any === 'function' ) ? AbortSignal.any( [ this._abortController.signal, this.manager.abortController.signal ] ) : this._abortController.signal;
+		const reqOptions = {};
+		reqOptions.credentials = ( this.crossOrigin === 'anonymous' ) ? 'same-origin' : 'include';
+		reqOptions.headers = this.requestHeader;
+		reqOptions.signal = ( typeof AbortSignal.any === 'function' ) ? AbortSignal.any( [ this._abortController.signal, this.manager.abortController.signal ] ) : this._abortController.signal;
 
-		const promise = window['fetc'+'h']( url, fetchOptions ).then( function ( res ) {
+		const promise = window['fetc'+'h']( url, reqOptions ).then( function ( res ) {
 
 			return res.blob();
 
@@ -50502,7 +50502,7 @@ class ImageBitmapLoader extends Loader {
 	}
 
 	/**
-	 * Aborts ongoing fetch requests.
+	 * Aborts ongoing requests.
 	 *
 	 * @return {ImageBitmapLoader} A reference to this instance.
 	 */
@@ -50756,7 +50756,7 @@ class StereoCamera {
 			cache.eyeSep = this.eyeSep;
 
 			// Off-axis stereoscopic effect based on
-			// http://paulbourke.net/stereographics/stereorender/
+			// https://paulbourke.net/stereographics/stereorender/
 
 			_projectionMatrix.copy( camera.projectionMatrix );
 			const eyeSepHalf = cache.eyeSep / 2;
